@@ -1,0 +1,10 @@
+{
+  "id": "video-dongpiandi",
+  "name": "懂片帝",
+  "type": "video-hub",
+  "author": "SmartBook",
+  "version": "1.0.2",
+  "icon": "film.stack",
+  "summary": "懂片帝AI影视资源",
+  "description": "懂片帝(dongpian17.com)智能影视助手，支持电影、电视剧、短剧、动漫、综艺全网资源浏览、搜索与高清播放"
+}
