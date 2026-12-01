@@ -1,0 +1,10 @@
+{
+  "id": "video-ddys",
+  "name": "低端影视",
+  "type": "video-hub",
+  "author": "SmartBook",
+  "version": "1.0.3",
+  "icon": "film.stack",
+  "summary": "低端影视资源",
+  "description": "低端影视(ddys.io)影视资源，支持电影、电视剧、动画分类浏览、搜索和播放"
+}
